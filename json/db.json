@@ -1,0 +1,85 @@
+{
+  "products": [
+    {
+      "name": "Iphone",
+      "description": "\"High-performance laptop for developers",
+      "price": "50000",
+      "category": "Electronics",
+      "stock": "15",
+      "img": "/pnf.png",
+      "id": "3"
+    },
+    {
+      "name": "headphone",
+      "description": "new headphone",
+      "price": "1200000",
+      "category": "Electronics",
+      "stock": "12",
+      "img": "/headphone.jpg",
+      "id": "4"
+    },
+    {
+      "name": "Tshirt",
+      "description": "Puma",
+      "price": "500",
+      "category": "Clothing",
+      "stock": "4",
+      "img": "/pumaTshirt.jpg",
+      "id": "6"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Electronics"
+    },
+    {
+      "id": "2",
+      "name": "Furniture"
+    },
+    {
+      "id": "3",
+      "name": "Clothing"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "role": "admin",
+      "email": "admin@example.com"
+    },
+    {
+      "id": "2",
+      "username": "john_doe",
+      "role": "customer",
+      "email": "john@example.com"
+    }
+  ],
+  "admin": [
+    {
+      "id": "1",
+      "adminEmail": "hiteshAdmin@gmail.com",
+      "adminPassword": "hitesh123"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "userId": 2,
+      "products": [
+        {
+          "productId": 1,
+          "quantity": 1
+        },
+        {
+          "productId": 2,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 165000,
+      "status": "Pending",
+      "orderDate": "2025-09-16"
+    }
+  ]
+}
